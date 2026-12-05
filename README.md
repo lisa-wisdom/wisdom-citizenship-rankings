@@ -1,5 +1,5 @@
 # Wisdom chat: billionaire citizenship rankings
 
-A redesigned Wisdom chat answer to "Which citizenship countries have the most billionaire entries and the most combined wealth in April 2024?"
+The original Wisdom chat response to "Which citizenship countries have the most billionaire entries and the most combined wealth in April 2024?", rebuilt as live HTML.
 
-Open `index.html`: summary tiles, three numbered findings whose "Show me" steps highlight countries on one entries-and-wealth chart, and a data table view. Data: all_billionaires_1997_2024.csv, April 2024 snapshot.
+Open `index.html`: the two Wisdom charts (entries and combined wealth by citizenship, each with a working "Show data" toggle), the three key takeaways, and the method note. Data: all_billionaires_1997_2024.csv, April 2024 snapshot.

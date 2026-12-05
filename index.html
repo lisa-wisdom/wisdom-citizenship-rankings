@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Proposed chat: billionaire citizenship rankings</title>
+<title>Original Wisdom chat: billionaire citizenship rankings</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
@@ -36,12 +36,42 @@ strong{font-weight:600;color:#0B1020}
 .wc-fol:hover{text-decoration-color:#544AEF !important}
 button:focus-visible,a:focus-visible{outline:2px solid #544AEF;outline-offset:2px}
 @media (max-width: 760px){.wc-side-extra{display:none !important}}
-.kpi{background:#FFFFFF;border:1px solid #E4E8F2;border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.kpi-l{font-size:13px;color:#1E2746;font-weight:500}
-.kpi-v{font-size:30px;line-height:36px;font-weight:400;letter-spacing:-0.02em;color:#0B1020}
-.kpi-s{font-size:12.5px;color:#4A5578}
-.fol{display:flex;gap:12px;align-items:center;padding:10px 0;color:#1E2746;font-size:13.5px;text-decoration:underline;text-decoration-color:#CBD2E3;text-underline-offset:3px}
-.settled .wc-bar{animation:none}
+.step{font-size:13px;color:#6B7699}
+.card{border:1px solid #E4E8F2;border-radius:8px;background:#FFFFFF}
+.card-h{padding:16px 14px 0}
+.card-t{margin:0;font-size:13px;font-weight:600;color:#0B1020}
+.card-s{margin-top:4px;font-size:12px;color:#6B7699}
+.plot{position:relative;padding:20px 14px 0}
+.ch{display:flex;font-size:11px;color:#6B7699;border-bottom:1px solid #D5DAE5;padding-bottom:4px}
+.row{display:flex;align-items:center;height:27.5px;border-bottom:1px dotted #D5DAE5;font-size:11.5px;color:#1E2746}
+.row:last-of-type{border-bottom:0}
+.row .lb{flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .tr{position:relative;flex:1;height:100%;display:flex;align-items:center}
+.row .tr::before{content:"";position:absolute;left:0;right:0;top:4px;bottom:4px;background:#F2F2F3}
+.row .b{position:relative;height:19px;background:#1B66C4;transform-origin:left center}
+.row .v{position:relative;margin-left:6px;font-size:11px;color:#6B7699;white-space:nowrap}
+.row:hover .b{background:#15529E}
+.ax{position:relative;height:30px;border-top:1px solid #8A94B0;font-size:11px;color:#6B7699}
+.ax span{position:absolute;top:10px;transform:translateX(-50%);white-space:nowrap}
+.ax i{position:absolute;top:0;width:1px;height:5px;background:#8A94B0}
+.tbl{width:100%;border-collapse:collapse;font-size:12px;margin-top:4px}
+.tbl th{text-align:left;font-weight:500;color:#6B7699;padding:6px 8px;border-bottom:1px solid #E4E8F2}
+.tbl td{padding:6px 8px;border-bottom:1px solid #F0F2F7;color:#1E2746;font-variant-numeric:tabular-nums}
+.tbl th:last-child,.tbl td:last-child{text-align:right}
+.card-f{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:16px;padding:8px 14px;border-top:1px solid #EEF0F5;font-size:12.5px;color:#4A5578}
+.chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 8px;border:0;border-radius:6px;background:#F2F4F7;color:#4A5578;font:inherit}
+.fr{display:flex;align-items:center;gap:14px}
+.ex{display:inline-flex;align-items:center;gap:6px;border:0;background:transparent;color:inherit;font:inherit;padding:4px;border-radius:6px}
+.tg{display:inline-flex;align-items:center;gap:8px;border:0;background:transparent;color:#1E2746;font:inherit;padding:4px;border-radius:6px;cursor:pointer}
+.tg .sw{width:26px;height:14px;border-radius:7px;background:#C9CFDC;position:relative;transition:background 120ms}
+.tg .sw::after{content:"";position:absolute;top:2px;left:2px;width:10px;height:10px;border-radius:50%;background:#FFFFFF;transition:left 120ms}
+.tg[aria-pressed="true"] .sw{background:#1B66C4}
+.tg[aria-pressed="true"] .sw::after{left:14px}
+.upd{text-align:right;font-size:11.5px;color:#6B7699;margin-top:8px}
+.tk{border:1px solid #E4E8F2;border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.tk h3{margin:0;font-size:13px;font-weight:600;color:#0B1020}
+.tk p{margin:0;font-size:13px;line-height:1.6;color:#1E2746;max-width:72ch}
+.src{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-size:12px;color:#4A5578;text-decoration:none}
 </style>
 </head>
 <body>
@@ -72,35 +102,28 @@ button:focus-visible,a:focus-visible{outline:2px solid #544AEF;outline-offset:2p
 
 <div style="width: 100%; max-width: 784px; margin: 0 auto; box-sizing: border-box; padding: 28px 24px 0; display: flex; flex-direction: column; gap: 20px">
 <div style="display: flex; justify-content: flex-end"><div style="max-width: 80%; background: #F2F4F9; border-radius: 16px; padding: 10px 16px; font-size: 13.5px; line-height: 1.5; color: #0B1020">Which citizenship countries have the most billionaire entries and the most combined wealth in April 2024?</div></div>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #6B7699"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>Queried and charted billionaire citizenship data</div>
 
-<section aria-labelledby="sum-h" style="display: flex; flex-direction: column; gap: 14px">
+<div class="step">Queried and charted billionaire citizenship data</div>
+<div class="card-wrap" id="c-entries"></div>
+
+<div class="step">Charted billionaire wealth by citizenship</div>
+<div class="card-wrap" id="c-wealth"></div>
+
+<div class="step">Composed response</div>
+<section aria-labelledby="sum-h" style="display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
-<h2 id="sum-h" style="margin: 0; font-size: 16px; font-weight: 600; color: #0B1020">Citizenship-country rankings and wealth shares</h2>
+<h2 id="sum-h" style="margin: 0; font-size: 15px; font-weight: 600; color: #0B1020">Citizenship-country rankings and wealth shares</h2>
 <div style="display: flex; gap: 2px; color: #4A5578"><button type="button" class="wc-ghost" aria-label="Open full screen" style="width: 30px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></button><button type="button" class="wc-ghost" aria-label="Save to dashboard" style="width: 30px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 3v18h18"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg></button><button type="button" class="wc-ghost" aria-label="Share" style="width: 30px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.59 13.51 6.83 3.98"></path><path d="m15.41 6.51-6.82 3.98"></path></svg></button></div>
 </div>
-<div style="font-size: 13px; color: #6B7699">April 2024 snapshot</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px">
-<div class="kpi"><div class="kpi-l">Billionaire entries</div><div class="kpi-v">2,781</div><div class="kpi-s">78 citizenship countries</div></div>
-<div class="kpi"><div class="kpi-l">Combined wealth</div><div class="kpi-v">$14.21T</div><div class="kpi-s">Sum of reported net worth</div></div>
-<div class="kpi"><div class="kpi-l">United States share</div><div class="kpi-v">40.1%</div><div class="kpi-s">of wealth; 29.2% of entries</div></div>
-<div class="kpi"><div class="kpi-l">Top 10 countries</div><div class="kpi-v">77.6%</div><div class="kpi-s">of combined wealth</div></div>
-</div>
-
-<div style="font-size: 13px; color: #6B7699; margin-top: 10px">Key findings</div>
-<div id="findings" style="display: flex; flex-direction: column; gap: 12px"></div>
-
-<article style="background: #F7F8FA; border-radius: 8px; padding: 16px 20px; display: flex; flex-direction: column; gap: 6px">
-<h3 style="margin: 0; font-size: 13px; font-weight: 500; color: #4A5578">Method and scope</h3>
-<p style="margin: 0; font-size: 13.5px; line-height: 1.6; color: #1E2746; max-width: 68ch">The chart shows the 11 citizenship countries that are in the top 10 by entries or by combined wealth. Counts are listed entries, not deduplicated individuals; wealth is the sum of their reported net worth. Citizenship labels are kept as recorded, so China, Hong Kong, and Taiwan stay separate. These rankings are by citizenship, not by residence or by wealth held within a country.</p>
+<div style="font-size: 13px; color: #6B7699">Key takeaways</div>
+<article class="tk"><h3>United States leads both rankings</h3><p>The United States accounts for <strong>29.2%</strong> of entries and <strong>40.1%</strong> of combined billionaire wealth in April 2024.</p></article>
+<article class="tk"><h3>China and India hold the next spots</h3><p>China ranks second and India third on both entry count and combined wealth.</p></article>
+<article class="tk"><h3>France ranks higher on wealth than headcount</h3><p>France is <strong>11th</strong> with <strong>53</strong> entries, but <strong>4th</strong> in combined wealth at <strong>$673.5 billion</strong>, ahead of Germany’s <strong>$643.9 billion</strong>.</p>
+<a href="#" class="src wc-src"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg>April 2024 citizenship-country rankings and wealth shares</a></article>
+<article style="background: #F7F8FA; border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; margin-top: 4px">
+<h3 style="margin: 0; font-size: 12.5px; font-weight: 500; color: #4A5578">Method and scope</h3>
+<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #1E2746; max-width: 72ch">The charts each show the top 10 citizenship countries. Counts are listed entries, not deduplicated individuals; wealth is the sum of their reported net worth. Citizenship labels are retained as recorded, so China, Hong Kong, and Taiwan remain separate. These are citizenship-based rankings, not rankings by residence or wealth held within a country.</p>
 </article>
-</section>
-
-<section aria-labelledby="fol-h" style="display: flex; flex-direction: column; gap: 4px; margin-top: 8px">
-<h2 id="fol-h" style="margin: 0 0 6px; font-size: 13px; font-weight: 400; color: #6B7699">Suggested follow-ups</h2>
-<a href="#" class="wc-fol fol"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg><span>Which business categories account for the most billionaire wealth in April 2024?</span></a>
-<a href="#" class="wc-fol fol"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg><span>What share of all billionaire wealth do the top 25 hold in April 2024?</span></a>
-<a href="#" class="wc-fol fol"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg><span>Which French billionaires account for most of France’s $673.5 billion?</span></a>
 </section>
 
 <div style="display: flex; align-items: center; gap: 2px; flex-wrap: wrap; color: #4A5578; font-size: 12.5px">
@@ -124,173 +147,57 @@ button:focus-visible,a:focus-visible{outline:2px solid #544AEF;outline-offset:2p
 </div>
 <script>
 (function () {
-  var D = [
-    { l: 'United States', n: 813, w: 5700.8, rn: 1, rw: 1, sn: 29.23, sw: 40.12 },
-    { l: 'China', n: 406, w: 1335.6, rn: 2, rw: 2, sn: 14.60, sw: 9.40 },
-    { l: 'India', n: 200, w: 953.7, rn: 3, rw: 3, sn: 7.19, sw: 6.71 },
-    { l: 'France', n: 53, w: 673.5, rn: 11, rw: 4, sn: 1.91, sw: 4.74 },
-    { l: 'Germany', n: 132, w: 643.9, rn: 4, rw: 5, sn: 4.75, sw: 4.53 },
-    { l: 'Russia', n: 120, w: 536.5, rn: 5, rw: 6, sn: 4.31, sw: 3.78 },
-    { l: 'Hong Kong', n: 67, w: 329.7, rn: 8, rw: 7, sn: 2.41, sw: 2.32 },
-    { l: 'Canada', n: 67, w: 314.7, rn: 8, rw: 8, sn: 2.41, sw: 2.21 },
-    { l: 'Italy', n: 73, w: 301.7, rn: 6, rw: 9, sn: 2.62, sw: 2.12 },
-    { l: 'Brazil', n: 69, w: 230.9, rn: 7, rw: 10, sn: 2.48, sw: 1.62 },
-    { l: 'United Kingdom', n: 55, w: 225.3, rn: 10, rw: 11, sn: 1.98, sw: 1.59 }
-  ];
-  var ACC = '#1B66C4', MUTE = '#CBD2E3';
-  var PANELS = [
-    { t: 'Billionaire entries', k: 'n', max: 900, ticks: [0, 450, 900], f: function (v) { return v.toLocaleString('en-US'); }, ax: function (v) { return v.toLocaleString('en-US'); } },
-    { t: 'Combined net worth (US$B)', k: 'w', max: 6000, ticks: [0, 3000, 6000], f: function (v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + 'B'; }, ax: function (v) { return '$' + v.toLocaleString('en-US') + 'B'; } }
-  ];
-  var F = [
-    { id: 'us', t: 'The United States leads both rankings', steps: [
-      { a: 'The United States has 813 entries, ', b: '29.2%', c: ' of all 2,781.', f: ['United States'] },
-      { a: 'Its $5,700.8 billion is ', b: '40.1%', c: ' of combined wealth, more than the next nine countries together.', f: ['United States'] }
-    ] },
-    { id: 'cn', t: 'China and India hold the next spots', steps: [
-      { a: 'China is second on both: 406 entries and ', b: '$1,335.6 billion', c: '.', f: ['China'] },
-      { a: 'India is third on both: 200 entries and ', b: '$953.7 billion', c: '.', f: ['India'] }
-    ] },
-    { id: 'fr', t: 'France ranks higher on wealth than headcount', steps: [
-      { a: 'France is ', b: '11th', c: ' by entries, with 53, two fewer than the United Kingdom.', f: ['France', 'United Kingdom'] },
-      { a: 'But it is ', b: '4th', c: ' in combined wealth: $673.5 billion, ahead of Germany’s $643.9 billion from 132 entries.', f: ['France', 'Germany'] },
-      { a: 'That is ', b: '$12.7 billion', c: ' per entry, against $7.0 billion for the United States.', f: ['France', 'United States'] }
-    ] }
-  ];
-  var S = { cw: 722, exp: {}, step: {}, table: {}, hov: null };
-
-  var IC = {
-    chev: '<path d="m6 9 6 6 6-6"></path>',
-    back: '<path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path>',
-    next: '<path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>',
-    redo: '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path>'
+  var I = {
+    filter: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3z"></path></svg>',
+    down: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>',
+    info: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>',
+    more: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"></circle><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle></svg>'
   };
-  function svg(p, st) { return '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none' + (st || '') + '">' + p + '</svg>'; }
-  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
-  function tw(s, fs) { return String(s).length * (fs || 12) * 0.58; }
-  function r1(v) { return Math.round(v * 10) / 10; }
-  var DOT = 'background-image: repeating-linear-gradient(to right, #B3BBCC 0 1px, transparent 1px 4px)';
-
-  function tipHtml(r, x, y, w) {
-    var lines = [
-      ['Entries', r.n.toLocaleString('en-US') + ' · rank ' + r.rn],
-      ['Share of entries', r.sn.toFixed(1) + '%'],
-      ['Combined net worth', PANELS[1].f(r.w) + ' · rank ' + r.rw],
-      ['Share of wealth', r.sw.toFixed(1) + '%'],
-      ['Per entry', '$' + (r.w / r.n).toFixed(1) + 'B']
-    ];
-    var tW = 264, tH = 32 + lines.length * 18;
-    var left = x + 14; if (left + tW > w) left = x - 14 - tW; if (left < 0) left = Math.max(0, Math.min(w - tW, x - tW / 2));
-    return '<div role="tooltip" style="position: absolute; left: ' + Math.round(left) + 'px; top: ' + Math.round(Math.max(-8, y - tH / 2)) + 'px; width: ' + tW + 'px; box-sizing: border-box; z-index: 6; pointer-events: none; background: #FFFFFF; border: 1px solid #E4E8F2; border-radius: 8px; box-shadow: 0 8px 20px rgba(20,26,51,0.08), 0 2px 6px rgba(20,26,51,0.04); padding: 10px 12px; display: flex; flex-direction: column; gap: 4px">' +
-      '<div style="font-size: 12.5px; line-height: 16px; font-weight: 600; color: #0B1020">' + esc(r.l) + '</div>' +
-      lines.map(function (l) { return '<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 12px; line-height: 14px; color: #4A5578"><span>' + l[0] + '</span><span style="color: #0B1020; font-weight: 500">' + l[1] + '</span></div>'; }).join('') + '</div>';
-  }
-
-  /* Small multiples: one label column, a zero-based panel per measure; chat spec 28px rows, 20px bars. */
-  function chart(fid, focus, w) {
-    var anyF = focus.length > 0, hovKey = S.hov && S.hov.indexOf(fid + ':') === 0 ? S.hov : null;
-    var labW = Math.round(Math.max(64, Math.max.apply(null, D.map(function (r) { return tw(r.l); })) + 16));
-    var narrow = w < 520, gap = 28, mT = 24, out = '';
-    var groups = narrow ? PANELS.map(function (p) { return [p]; }) : [PANELS];
-    groups.forEach(function (ps, gi) {
-      var n = ps.length, pw = (w - labW - gap * (n - 1)) / n, y = mT, h = mT + D.length * 28 + 30;
-      var html = '';
-      ps.forEach(function (p, pi) {
-        var px0 = labW + pi * (pw + gap), vw = Math.max.apply(null, D.map(function (r) { return tw(p.f(r[p.k])); })) + 10;
-        var pL = px0, pR = px0 + pw - vw;
-        var X = function (v) { return pL + v / p.max * (pR - pL); };
-        html += '<div style="position: absolute; left: ' + r1(px0) + 'px; top: 2px; font-size: 12px; line-height: 14px; font-weight: 500; color: #4A5578; white-space: nowrap">' + p.t + '</div>';
-        D.forEach(function (r, i) {
-          var by = mT + i * 28 + 4, bw = Math.max(X(r[p.k]) - pL, 1.5), k = fid + ':' + i;
-          var on = hovKey ? hovKey === k : (!anyF || focus.indexOf(r.l) >= 0);
-          html += '<div style="position: absolute; left: ' + r1(pL) + 'px; top: ' + by + 'px; width: ' + r1(pR - pL) + 'px; height: 20px; background: #F2F4F7"></div>' +
-            '<div class="wc-bar" style="position: absolute; left: ' + r1(pL) + 'px; top: ' + by + 'px; width: ' + r1(bw) + 'px; height: 20px; background: ' + (on ? ACC : MUTE) + '; transform-origin: left center"></div>' +
-            '<div style="position: absolute; left: ' + r1(pL + bw + 6) + 'px; top: ' + by + 'px; line-height: 20px; color: ' + (on ? '#262626' : '#9AA1B2') + '; font-weight: ' + (on && anyF ? 500 : 400) + '; white-space: nowrap">' + p.f(r[p.k]) + '</div>';
-        });
-        var axY = mT + D.length * 28;
-        html += '<div style="position: absolute; left: ' + r1(pL) + 'px; top: ' + mT + 'px; height: ' + (axY - mT) + 'px; width: 1px; background: #3E4658; z-index: 1"></div>';
-        p.ticks.forEach(function (t, ti) {
-          var tx = X(t), tf = ti === 0 ? 'none' : (ti === p.ticks.length - 1 ? 'translateX(-100%)' : 'translateX(-50%)');
-          html += '<div style="position: absolute; left: ' + r1(tx) + 'px; top: ' + axY + 'px; width: 0; height: 4px; border-left: 1px solid #A6ACB8"></div>' +
-            '<div style="position: absolute; left: ' + r1(tx) + 'px; top: ' + (axY + 9) + 'px; transform: ' + tf + '; font-size: 12px; line-height: 14px; color: #6B6B6B; white-space: nowrap">' + p.ax(t) + '</div>';
-        });
-      });
-      D.forEach(function (r, i) {
-        var sy = mT + i * 28, k = fid + ':' + i, on = hovKey ? hovKey === k : (!anyF || focus.indexOf(r.l) >= 0);
-        html += '<div style="position: absolute; left: 0; right: 0; top: ' + sy + 'px; height: 1px; ' + DOT + '"></div>' +
-          '<div style="position: absolute; left: 0; top: ' + (sy + 4) + 'px; width: ' + (labW - 10) + 'px; line-height: 20px; color: #262626; font-weight: ' + (on && anyF ? 600 : 400) + '; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">' + esc(r.l) + '</div>' +
-          '<button type="button" class="wc-hit" data-hov="' + k + '" aria-label="' + esc(r.l + ', ' + r.n + ' entries, ' + PANELS[1].f(r.w)) + '" style="position: absolute; left: 0; top: ' + sy + 'px; width: 100%; height: 28px; background: transparent; border: 0; padding: 0; margin: 0; cursor: pointer; z-index: 4"></button>';
-      });
-      html += '<div style="position: absolute; left: 0; right: 0; top: ' + (mT + D.length * 28) + 'px; height: 1px; ' + DOT + '"></div>';
-      if (hovKey) {
-        var i = +hovKey.split(':')[1];
-        html += tipHtml(D[i], w * 0.55, mT + i * 28 + 14, w);
-      }
-      out += '<div style="position: relative; height: ' + h + 'px; font-size: 12px; margin-top: ' + (gi ? 20 : 0) + 'px">' + html + '</div>';
+  var C = [
+    { id: 'c-entries', title: 'Billionaire Entries by Citizenship', sub: 'Top 10 countries · April 2024 snapshot',
+      col: 'Billionaire entries', lw: 89, max: 1000, ticks: [0, 250, 500, 750, 1000],
+      tick: function (v) { return v.toLocaleString('en-US'); }, fmt: function (v) { return String(v); },
+      rows: [['United States', 813], ['China', 406], ['India', 200], ['Germany', 132], ['Russia', 120], ['Italy', 73], ['Brazil', 69], ['Hong Kong', 67], ['Canada', 67], ['United Kingdom', 55]] },
+    { id: 'c-wealth', title: 'Billionaire Wealth by Citizenship', sub: 'Top 10 countries by combined net worth · April 2024 · US$ billions',
+      col: 'Combined Net Worth (US$B)', lw: 77, max: 8000, ticks: [0, 2000, 4000, 6000, 8000],
+      tick: function (v) { return '$' + v.toLocaleString('en-US') + 'B'; },
+      fmt: function (v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + 'B'; },
+      rows: [['United States', 5700.8], ['China', 1335.6], ['India', 953.7], ['France', 673.5], ['Germany', 643.9], ['Russia', 536.5], ['Hong Kong', 329.7], ['Canada', 314.7], ['Italy', 301.7], ['Brazil', 230.9]] }
+  ];
+  function chart(c) {
+    var h = '<div class="ch"><span style="width:' + c.lw + 'px;flex:none">Country</span><span>' + c.col + '</span></div>';
+    c.rows.forEach(function (r, i) {
+      h += '<div class="row" title="' + r[0] + ': ' + c.fmt(r[1]) + '"><span class="lb" style="width:' + c.lw + 'px">' + r[0] +
+        '</span><span class="tr"><span class="b wc-bar" style="width:' + (r[1] / c.max * 100) + '%;animation-delay:' + (i * 30) + 'ms"></span><span class="v">' + c.fmt(r[1]) + '</span></span></div>';
     });
-    return out;
+    h += '<div style="display:flex"><span style="width:' + c.lw + 'px;flex:none"></span><div class="ax" style="flex:1">';
+    c.ticks.forEach(function (t) {
+      var p = t / c.max * 100;
+      h += '<i style="left:calc(' + p + '% - ' + (p === 100 ? 1 : 0) + 'px)"></i><span style="left:' + p + '%' + (p === 100 ? ';transform:translateX(-100%)' : '') + '">' + c.tick(t) + '</span>';
+    });
+    return h + '</div></div>';
   }
-
-  function table() {
-    var head = ['Country of citizenship', 'Entries', 'Rank', 'Share of entries', 'Combined net worth', 'Rank', 'Share of wealth'];
-    var al = ['left', 'right', 'right', 'right', 'right', 'right', 'right'], gtc = '1.6fr 0.8fr 0.6fr 1fr 1.2fr 0.6fr 1fr';
-    var rows = D.map(function (r) { return [r.l, r.n.toLocaleString('en-US'), r.rn, r.sn.toFixed(1) + '%', PANELS[1].f(r.w), r.rw, r.sw.toFixed(1) + '%']; });
-    function row(cells, st) { return '<div style="display: grid; grid-template-columns: ' + gtc + '; ' + st + '">' + cells.map(function (c, i) { return '<div style="padding: 7px 12px; text-align: ' + al[i] + '">' + esc(c) + '</div>'; }).join('') + '</div>'; }
-    return '<div style="overflow-x: auto; border: 1px solid #E4E8F2; border-radius: 8px"><div style="min-width: 600px; font-size: 12.5px; font-variant-numeric: tabular-nums">' +
-      row(head, 'background: #F2F4F9; color: #4A5578; font-weight: 500') +
-      rows.map(function (c) { return row(c, 'border-top: 1px solid #E4E8F2; color: #1E2746'); }).join('') +
-      '</div></div><div style="margin-top: 8px; font-size: 12px; color: #6B7699">Showing 11 of 78 countries · totals: 2,781 entries, $14,209.6B</div>';
+  function table(c) {
+    var h = '<table class="tbl"><thead><tr><th scope="col">Country</th><th scope="col">' + c.col + '</th></tr></thead><tbody>';
+    c.rows.forEach(function (r) { h += '<tr><td>' + r[0] + '</td><td>' + c.fmt(r[1]) + '</td></tr>'; });
+    return h + '</tbody></table>';
   }
-
-  function finding(f, idx) {
-    var open = !!S.exp[f.id], st = S.step[f.id] || 0, step = f.steps[st], tab = !!S.table[f.id];
-    var h = '<article style="background: #FFFFFF; border: 1px solid #E4E8F2; border-radius: 8px; padding: 20px">' +
-      '<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px"><div style="display: flex; align-items: center; gap: 12px; min-width: 0"><span aria-hidden="true" style="flex: none; width: 22px; height: 22px; border-radius: 6px; background: #F2F4F9; color: #1E2746; font-size: 12px; display: inline-flex; align-items: center; justify-content: center">' + (idx + 1) + '</span><h3 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; color: #0B1020">' + f.t + '</h3></div>' +
-      '<button type="button" class="wd-btn" aria-expanded="' + open + '" data-act="tg" data-f="' + f.id + '">' + (open ? 'Hide' : 'Show me') + svg(IC.chev, '; transform: rotate(' + (open ? 180 : 0) + 'deg); transition: transform 160ms') + '</button></div>';
-    if (open) {
-      h += '<div style="margin-top: 14px; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap"><span style="font-size: 12px; color: oklch(.56 .021243 274)">' + (st + 1) + ' of ' + f.steps.length + '</span><div style="display: flex; align-items: center; gap: 8px">' +
-        '<button type="button" class="wd-btn" data-act="back" data-f="' + f.id + '"' + (st === 0 ? ' disabled' : '') + '>' + svg(IC.back) + 'Back</button>' +
-        '<button type="button" class="wd-btn" data-act="next" data-f="' + f.id + '"' + (st === f.steps.length - 1 ? ' disabled' : '') + '>Next' + svg(IC.next) + '</button>' +
-        '<button type="button" class="wd-btn wd-ghost" aria-label="Start over" title="Start over" data-act="restart" data-f="' + f.id + '">' + svg(IC.redo) + '</button></div></div>' +
-        '<div aria-live="polite" style="min-height: 22px; background: oklch(.965 .004 274); border-radius: 8px; padding: 12px 16px; font-size: 14px; line-height: 1.55; color: oklch(.2 .012904 274)">' + esc(step.a) + '<strong style="font-weight: 600">' + esc(step.b) + '</strong>' + esc(step.c) + '</div></div>' +
-        '<figure style="margin: 18px 0 0; padding-top: 18px; border-top: 1px solid #E4E8F2; display: flex; flex-direction: column">' +
-        '<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 18px"><figcaption style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><div style="font-size: 14px; line-height: 20px; font-weight: 600; color: #6B6B6B">Entries and combined wealth by citizenship</div><div style="font-size: 13px; line-height: 18px; color: #6B6B6B">Top 10 on either measure · April 2024 · sorted by wealth</div></figcaption>' +
-        '<button type="button" class="wd-btn" aria-pressed="' + tab + '" data-act="table" data-f="' + f.id + '">' + (tab ? 'Show chart' : 'Show data') + '</button></div>' +
-        (tab ? table() : chart(f.id, step.f, S.cw - 42)) + '</figure>' +
-        '<div style="display: flex; gap: 6px; justify-content: center; margin-top: 14px">' + f.steps.map(function (_, i) { return '<button type="button" aria-label="Step ' + (i + 1) + '" data-act="go" data-i="' + i + '" data-f="' + f.id + '" style="width: 8px; height: 8px; padding: 0; border: 0; border-radius: 99px; cursor: pointer; background: ' + (i === st ? '#1E2746' : '#CBD2E3') + '"></button>'; }).join('') + '</div>';
-    }
-    return h + '</article>';
-  }
-
-  var root = document.getElementById('findings');
-  function render() {
-    var a = document.activeElement, key = a && a.dataset ? (a.dataset.act || '') + '|' + (a.dataset.f || '') + '|' + (a.dataset.i || '') + '|' + (a.dataset.hov || '') : null;
-    root.innerHTML = F.map(finding).join('');
-    if (key && root.contains(a) === false) {
-      var b = [].slice.call(root.querySelectorAll('button')).find(function (x) { return (x.dataset.act || '') + '|' + (x.dataset.f || '') + '|' + (x.dataset.i || '') + '|' + (x.dataset.hov || '') === key; });
-      if (b && !b.disabled) b.focus({ preventScroll: true });
-    }
-  }
-  root.addEventListener('click', function (e) {
-    var b = e.target.closest('button[data-act]'); if (!b) return;
-    var id = b.dataset.f, f = F.filter(function (x) { return x.id === id; })[0], st = S.step[id] || 0, n = f.steps.length;
-    var act = b.dataset.act;
-    if (act === 'tg') S.exp[id] = !S.exp[id];
-    else if (act === 'back') S.step[id] = Math.max(0, st - 1);
-    else if (act === 'next') S.step[id] = Math.min(n - 1, st + 1);
-    else if (act === 'restart') S.step[id] = 0;
-    else if (act === 'go') S.step[id] = +b.dataset.i;
-    else if (act === 'table') S.table[id] = !S.table[id];
-    S.hov = null; render();
+  C.forEach(function (c) {
+    var el = document.getElementById(c.id);
+    el.innerHTML = '<div class="card"><div class="card-h"><h3 class="card-t">' + c.title + '</h3><div class="card-s">' + c.sub + '</div></div>' +
+      '<div class="plot">' + chart(c) + '</div>' +
+      '<div class="card-f"><button type="button" class="chip wc-ghost" aria-label="2 filters">' + I.filter + '2' + I.down + '</button>' +
+      '<div class="fr"><button type="button" class="ex wc-ghost">Explain this ' + I.info + '</button>' +
+      '<button type="button" class="tg" aria-pressed="false"><span class="sw" aria-hidden="true"></span>Show data</button>' +
+      '<button type="button" class="ex wc-ghost" aria-label="More options">' + I.more + '</button></div></div></div>' +
+      '<div class="upd">Updated at Dec 1, 6:48 PM</div>';
+    var tg = el.querySelector('.tg'), plot = el.querySelector('.plot');
+    tg.addEventListener('click', function () {
+      var on = tg.getAttribute('aria-pressed') !== 'true';
+      tg.setAttribute('aria-pressed', String(on));
+      plot.innerHTML = on ? table(c) : chart(c);
+    });
   });
-  function setHov(k) { if (S.hov !== k) { S.hov = k; render(); } }
-  root.addEventListener('mouseover', function (e) { var b = e.target.closest('button[data-hov]'); setHov(b ? b.dataset.hov : null); });
-  root.addEventListener('mouseleave', function () { setHov(null); });
-  root.addEventListener('focusin', function (e) { var b = e.target.closest('button[data-hov]'); if (b) setHov(b.dataset.hov); });
-  if (typeof ResizeObserver !== 'undefined') new ResizeObserver(function (es) { var w = Math.floor(es[0].contentRect.width); if (w > 0 && Math.abs(w - S.cw) > 1) { S.cw = w; render(); } }).observe(root);
-  S.exp.us = true;
-  render();
-  requestAnimationFrame(function () { setTimeout(function () { root.classList.add('settled'); }, 600); });
 })();
 </script>
 </body>
