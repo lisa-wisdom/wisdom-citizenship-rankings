@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Proposed chat: billionaire citizenship insights with editorial charts</title>
+<title>Proposed chat: billionaire citizenship insights with multi bar charts</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
@@ -41,25 +41,25 @@ button:focus-visible,a:focus-visible{outline:2px solid #544AEF;outline-offset:2p
 .fd > p{margin:0;font-size:13.5px;line-height:1.6;color:#1E2746;max-width:68ch}
 .ed{margin-top:10px;padding-top:16px;border-top:1px solid #EEF0F5}
 .ed-s{font-size:12.5px;color:#6B7699}
-.ed-plot{position:relative;margin-top:18px}
-.ch{display:flex;font-size:11.5px;color:#6B7699;border-bottom:1px solid #D5DAE5;padding-bottom:5px}
-.row{display:flex;align-items:center;height:29px;border-bottom:1px dotted #D5DAE5;font-size:12px;color:#1E2746;cursor:default}
-.row:last-of-type{border-bottom:0}
-.row .lb{flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:8px;box-sizing:border-box}
-.row.f .lb{font-weight:600;color:#0B1020}
-.row .tr{position:relative;flex:1;height:20px;display:flex;align-items:center;background:#F2F4F7}
-.row .b{position:relative;height:20px;background:#7F8798;transform-origin:left center;transition:background-color 120ms}
-.row.f .b{background:#1B66C4}
-.row .v{position:relative;margin-left:6px;font-size:11.5px;color:#4A5578;white-space:nowrap;font-variant-numeric:tabular-nums}
-.row.f .v.in{position:absolute;margin:0;right:auto;color:#FFFFFF;font-weight:600}
-.ed-plot.hov .row .b{background:#C5CAD6}
-.ed-plot.hov .row.on .b{background:#1B66C4}
-.ed-plot.hov .row.f:not(.on) .b{background:#8DB0E0}
-.ax{position:relative;height:28px;border-top:1px solid #8A94B0;font-size:11.5px;color:#6B7699}
-.ax span{position:absolute;top:9px;transform:translateX(-50%);white-space:nowrap}
-.ax i{position:absolute;top:0;width:1px;height:5px;background:#8A94B0}
-.tip{position:absolute;z-index:5;pointer-events:none;background:#0B1020;color:#FFFFFF;font-size:12px;line-height:1.45;padding:7px 10px;border-radius:6px;white-space:nowrap;box-shadow:0 4px 12px rgba(11,16,32,.18)}
+.ed-plot{position:relative;margin-top:16px}
+/* Multi bar (Wisdom chart library): 120px label column drawn once, equal panels 24px apart, no value axis */
+.mb-h,.mb-r{display:grid;grid-template-columns:120px 1fr 1fr;column-gap:24px;align-items:center}
+.mb-h{font-size:12px;color:#6B6B6B;padding-bottom:6px;border-bottom:1px solid #DBDFE9}
+.mb-r{height:29px;border-top:1px dotted #B3BBCC;font-size:12px;color:#262626;cursor:default;transition:opacity 120ms}
+.mb-r:first-of-type{border-top:0}
+.mb-r .lb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mb-r.f .lb{font-weight:600;color:#0B1020}
+.mb-r .tr{position:relative;height:20px;background:#F2F4F7}
+.mb-r .b{position:absolute;left:0;top:0;height:20px;background:#7F8798;transform-origin:left center}
+.mb-r.f .b.p0{background:#1B66C4}
+.mb-r.f .b.p1{background:#C3408B}
+.mb-r .v{position:absolute;top:0;line-height:20px;font-size:12px;color:#262626;white-space:nowrap;font-variant-numeric:tabular-nums}
+.mb-r.f .v{font-weight:600}
+.ed-plot.hov .mb-r:not(.on){opacity:.4}
+.tip{position:absolute;z-index:5;pointer-events:none;background:#0B1020;color:#FFFFFF;font-size:12px;line-height:1.5;padding:7px 10px;border-radius:6px;white-space:nowrap;box-shadow:0 4px 12px rgba(11,16,32,.18)}
 .tip b{font-weight:600}
+.tip i{display:inline-block;width:8px;height:8px;margin-right:6px;font-style:normal}
+@media (max-width: 520px){.mb-h,.mb-r{grid-template-columns:92px 1fr 1fr;column-gap:14px}}
 .srcs{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px}
 .src{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#4A5578;text-decoration:none}
 </style>
@@ -103,7 +103,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #544AEF;outline-offset:2p
 <div id="findings" style="display: flex; flex-direction: column; gap: 12px"></div>
 <article style="background: #F7F8FA; border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; margin-top: 4px">
 <h3 style="margin: 0; font-size: 12.5px; font-weight: 500; color: #4A5578">Method and scope</h3>
-<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #1E2746; max-width: 72ch">Each chart shows the top 10 citizenship countries for its measure, so France appears only on the wealth charts. Counts are listed entries, not deduplicated individuals; wealth is the sum of their reported net worth. Citizenship labels are retained as recorded, so China, Hong Kong, and Taiwan remain separate. These are citizenship-based rankings, not rankings by residence or wealth held within a country.</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #1E2746; max-width: 72ch">Each chart lists the 11 citizenship countries in the top 10 by entries or by combined wealth, sorted by entries; each measure has its own scale. Counts are listed entries, not deduplicated individuals; wealth is the sum of their reported net worth. Citizenship labels are retained as recorded, so China, Hong Kong, and Taiwan remain separate. These are citizenship-based rankings, not rankings by residence or wealth held within a country.</p>
 </article>
 </section>
 
@@ -129,82 +129,79 @@ button:focus-visible,a:focus-visible{outline:2px solid #544AEF;outline-offset:2p
 <script>
 (function () {
   var TBL = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg>';
-  var ENT = { col: 'Billionaire entries', lw: 112, max: 1000, ticks: [0, 250, 500, 750, 1000], total: 2781,
-    tick: function (v) { return v.toLocaleString('en-US'); }, fmt: function (v) { return v.toLocaleString('en-US'); },
-    rows: [['United States', 813, 1], ['China', 406, 2], ['India', 200, 3], ['Germany', 132, 4], ['Russia', 120, 5], ['Italy', 73, 6], ['Brazil', 69, 7], ['Hong Kong', 67, 8], ['Canada', 67, 8], ['United Kingdom', 55, 10]] };
-  var WLT = { col: 'Combined net worth (US$B)', lw: 112, max: 6000, ticks: [0, 1500, 3000, 4500, 6000], total: 14209.6,
-    tick: function (v) { return '$' + v.toLocaleString('en-US') + 'B'; },
-    fmt: function (v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + 'B'; },
-    rows: [['United States', 5700.8, 1], ['China', 1335.6, 2], ['India', 953.7, 3], ['France', 673.5, 4], ['Germany', 643.9, 5], ['Russia', 536.5, 6], ['Hong Kong', 329.7, 7], ['Canada', 314.7, 8], ['Italy', 301.7, 9], ['Brazil', 230.9, 10]] };
+  // One row per country, the same rows in both panels, sorted by the first panel (entries).
+  var D = [
+    ['United States', 813, 5700.8, 1, 1], ['China', 406, 1335.6, 2, 2], ['India', 200, 953.7, 3, 3],
+    ['Germany', 132, 643.9, 4, 5], ['Russia', 120, 536.5, 5, 6], ['Italy', 73, 301.7, 6, 9],
+    ['Brazil', 69, 230.9, 7, 10], ['Hong Kong', 67, 329.7, 8, 7], ['Canada', 67, 314.7, 8, 8],
+    ['United Kingdom', 55, 225.3, 10, 11], ['France', 53, 673.5, 11, 4]
+  ];
+  // Each panel gets its own domain; pad keeps room at the right for the value label.
+  var P = [
+    { title: 'Billionaire entries', color: '#1B66C4', idx: 1, rk: 3, total: 2781, pad: 44,
+      fmt: function (v) { return v.toLocaleString('en-US'); } },
+    { title: 'Combined net worth (US$B)', color: '#C3408B', idx: 2, rk: 4, total: 14209.6, pad: 74,
+      fmt: function (v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + 'B'; } }
+  ];
+  P.forEach(function (p) { p.max = Math.max.apply(null, D.map(function (d) { return d[p.idx]; })); });
+  var SRC = 'April 2024 citizenship-country rankings and wealth shares';
+  var SUB = 'Entries and combined net worth by citizenship · April 2024 · countries in the top 10 on either measure';
   var F = [
     { h: 'United States leads both rankings',
       p: 'The United States accounts for <strong>29.2%</strong> of entries and <strong>40.1%</strong> of combined billionaire wealth in April 2024.',
-      t: 'The United States has 813 billionaire entries, twice as many as China',
-      s: 'Billionaire entries by citizenship · top 10 · April 2024', c: ENT, focus: 'United States',
-      src: ['April 2024 citizenship-country rankings and wealth shares'] },
+      focus: 'United States' },
     { h: 'China and India hold the next spots',
       p: 'China ranks second and India third on both entry count and combined wealth.',
-      t: 'China is second in combined wealth at $1.34 trillion, under a quarter of the US total',
-      s: 'Combined net worth by citizenship · top 10 · April 2024 · US$ billions', c: WLT, focus: 'China',
-      src: ['April 2024 citizenship-country rankings and wealth shares'] },
+      focus: 'China' },
     { h: 'France ranks higher on wealth than headcount',
       p: 'France is <strong>11th</strong> with <strong>53</strong> entries, but <strong>4th</strong> in combined wealth at <strong>$673.5 billion</strong>, ahead of Germany’s <strong>$643.9 billion</strong>.',
-      t: 'France is fourth in combined wealth with just 53 entries, ahead of Germany with 132',
-      s: 'Combined net worth by citizenship · top 10 · April 2024 · US$ billions', c: WLT, focus: 'France',
-      src: ['April 2024 citizenship-country rankings and wealth shares'] }
+      focus: 'France' }
   ];
   function chart(f, i) {
-    var c = f.c, h = '<div class="ch"><span style="width:' + c.lw + 'px;flex:none">Country</span><span>' + c.col + '</span></div>';
-    c.rows.forEach(function (r, j) {
-      var foc = r[0] === f.focus, w = r[1] / c.max * 100;
-      h += '<div class="row' + (foc ? ' f' : '') + '" data-i="' + i + '" data-j="' + j + '" tabindex="0" aria-label="' + r[0] + ': ' + c.fmt(r[1]) + '">' +
-        '<span class="lb" style="width:' + c.lw + 'px">' + r[0] + '</span><span class="tr">' +
-        '<span class="b wc-bar" style="width:' + w + '%;animation-delay:' + (j * 30) + 'ms"></span>' +
-        (foc ? '<span class="v in" data-w="' + w + '">' + c.fmt(r[1]) + '</span>' : '<span class="v">' + c.fmt(r[1]) + '</span>') + '</span></div>';
+    var h = '<div class="mb-h"><span>Country</span>' + P.map(function (p) { return '<span>' + p.title + '</span>'; }).join('') + '</div><div class="mb-b">';
+    D.forEach(function (d, j) {
+      var foc = d[0] === f.focus;
+      h += '<div class="mb-r' + (foc ? ' f' : '') + '" data-i="' + i + '" data-j="' + j + '" tabindex="0" aria-label="' + d[0] + ': ' + P[0].fmt(d[1]) + ' entries, ' + P[1].fmt(d[2]) + '"><span class="lb">' + d[0] + '</span>';
+      P.forEach(function (p, k) {
+        var r = d[p.idx] / p.max, w = 'calc((100% - ' + p.pad + 'px) * ' + r.toFixed(5) + ')';
+        h += '<span class="tr"><span class="b wc-bar p' + k + '" style="width:' + w + ';animation-delay:' + (j * 30) + 'ms"></span>' +
+          '<span class="v" style="left:calc(' + w + ' + 6px)">' + p.fmt(d[p.idx]) + '</span></span>';
+      });
+      h += '</div>';
     });
-    h += '<div style="display:flex"><span style="width:' + c.lw + 'px;flex:none"></span><div class="ax" style="flex:1">';
-    c.ticks.forEach(function (t) {
-      var p = t / c.max * 100;
-      h += '<i style="left:calc(' + p + '% - ' + (p === 100 ? 1 : 0) + 'px)"></i><span style="left:' + p + '%' + (p === 100 ? ';transform:translateX(-100%)' : '') + '">' + c.tick(t) + '</span>';
-    });
-    return h + '</div></div>';
+    return h + '</div>';
   }
   var box = document.getElementById('findings');
   box.innerHTML = F.map(function (f, i) {
     return '<article class="fd"><h3>' + f.h + '</h3><p>' + f.p + '</p>' +
-      '<figure class="ed" style="margin:10px 0 0"><figcaption class="ed-s">' + f.s + '</figcaption>' +
+      '<figure class="ed" style="margin:10px 0 0"><figcaption class="ed-s">' + SUB + '</figcaption>' +
       '<div class="ed-plot">' + chart(f, i) + '</div></figure>' +
-      '<div class="srcs">' + f.src.map(function (s) { return '<a href="#" class="src wc-src">' + TBL + s + '</a>'; }).join('') + '</div></article>';
+      '<div class="srcs"><a href="#" class="src wc-src">' + TBL + SRC + '</a></div></article>';
   }).join('');
-  // Focus value sits inside the bar end in white; move it outside if the bar is too short.
-  function place() {
-    box.querySelectorAll('.v.in').forEach(function (v) {
-      var tr = v.parentNode, bw = tr.clientWidth * parseFloat(v.dataset.w) / 100, vw = v.offsetWidth;
-      if (bw - vw - 16 >= 0) { v.style.left = (bw - vw - 8) + 'px'; v.style.color = ''; v.style.position = ''; }
-      else { v.style.position = 'relative'; v.style.left = '0'; v.style.marginLeft = '6px'; v.style.color = '#0B1020'; }
-    });
-  }
-  place();
-  if (window.ResizeObserver) new ResizeObserver(place).observe(box);
-  // Hover isolates any bar and shows its value, rank and share.
+  // Hover: the row stays at full strength, others dim to 40%; the tooltip lists both panels.
   var tip = null;
-  function hide() { if (tip) { tip.remove(); tip = null; } box.querySelectorAll('.ed-plot.hov').forEach(function (p) { p.classList.remove('hov'); p.querySelectorAll('.on').forEach(function (r) { r.classList.remove('on'); }); }); }
+  function hide() {
+    if (tip) { tip.remove(); tip = null; }
+    box.querySelectorAll('.ed-plot.hov').forEach(function (p) { p.classList.remove('hov'); p.querySelectorAll('.on').forEach(function (r) { r.classList.remove('on'); }); });
+  }
   function show(row) {
     hide();
-    var f = F[+row.dataset.i], r = f.c.rows[+row.dataset.j], plot = row.closest('.ed-plot');
+    var d = D[+row.dataset.j], plot = row.closest('.ed-plot');
     plot.classList.add('hov'); row.classList.add('on');
     tip = document.createElement('div'); tip.className = 'tip';
-    tip.innerHTML = '<b>' + r[0] + '</b><br>' + f.c.fmt(r[1]) + (f.c === ENT ? ' entries' : '') + ' · rank ' + r[2] + '<br>' + (r[1] / f.c.total * 100).toFixed(1) + '% of all ' + (f.c === ENT ? 'entries' : 'billionaire wealth');
+    tip.innerHTML = '<b>' + d[0] + '</b>' + P.map(function (p) {
+      return '<br><i style="background:' + p.color + '"></i>' + (p.idx === 1 ? 'Entries: ' : 'Net worth: ') + p.fmt(d[p.idx]) +
+        ' · rank ' + d[p.rk] + ' · ' + (d[p.idx] / p.total * 100).toFixed(1) + '%';
+    }).join('');
     plot.appendChild(tip);
-    var bar = row.querySelector('.b'), pr = plot.getBoundingClientRect(), br = bar.getBoundingClientRect();
-    var x = Math.min(br.right - pr.left + 10, plot.clientWidth - tip.offsetWidth);
-    tip.style.left = Math.max(0, x) + 'px';
-    tip.style.top = (row.offsetTop - tip.offsetHeight - 4 < 0 ? row.offsetTop + row.offsetHeight + 4 : row.offsetTop - tip.offsetHeight - 4) + 'px';
+    var x = Math.max(0, Math.min(plot.clientWidth - tip.offsetWidth, 128));
+    tip.style.left = x + 'px';
+    var below = row.offsetTop - tip.offsetHeight - 4 < 0;
+    tip.style.top = (below ? row.offsetTop + row.offsetHeight + 4 : row.offsetTop - tip.offsetHeight - 4) + 'px';
   }
-  box.addEventListener('mouseover', function (e) { var row = e.target.closest('.row'); if (row) show(row); });
-  box.addEventListener('mouseleave', hide);
-  box.addEventListener('mouseout', function (e) { if (!e.relatedTarget || !e.relatedTarget.closest || !e.relatedTarget.closest('.row')) hide(); });
-  box.addEventListener('focusin', function (e) { var row = e.target.closest('.row'); if (row) show(row); });
+  box.addEventListener('mouseover', function (e) { var row = e.target.closest('.mb-r'); if (row) show(row); });
+  box.addEventListener('mouseout', function (e) { if (!e.relatedTarget || !e.relatedTarget.closest || !e.relatedTarget.closest('.mb-r')) hide(); });
+  box.addEventListener('focusin', function (e) { var row = e.target.closest('.mb-r'); if (row) show(row); });
   box.addEventListener('focusout', hide);
 })();
 </script>
