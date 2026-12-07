@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Original Wisdom chat: billionaire citizenship rankings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#1E2746}a:hover{color:#544AEF}
+strong{font-weight:600;color:#0B1020}
+.wc-bar{animation:wcGrowX 520ms cubic-bezier(0.2,0.7,0.2,1) both;transition:background-color 120ms}
+.wc-col{animation:wcGrowY 520ms cubic-bezier(0.2,0.7,0.2,1) both;transition:background-color 120ms}
+.wc-draw{animation:wcFade 520ms ease-out both}
+.wc-fade{animation:wcFade 520ms ease-out both}
+.wc-dot{transition:opacity 120ms,width 120ms,height 120ms,left 120ms,top 120ms}
+@keyframes wcGrowX{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes wcGrowY{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes wcDraw{to{stroke-dashoffset:0}}
+@keyframes wcFade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){.wc-bar,.wc-col{animation:wcFade 200ms both}.wc-draw{animation:none}}
+.wc-hit:focus-visible,.wc-dot:focus-visible{outline:2px solid #544AEF;outline-offset:-2px}
+:root{--wd-fg-primary:oklch(.2 .012904 274);--wd-fg-tertiary:oklch(.75 .016492 274);--wd-bg-surface:oklch(.994048 .00119 274);--wd-border-default:color-mix(in srgb, oklch(.23 .012907 274) 16%, transparent);--wd-bg-hover:color-mix(in srgb, oklch(.23 .012907 274) 6%, transparent);--wd-bg-pressed:oklch(.9 .006963 274);--wd-focus:oklch(.4 .019811 274)}
+/* wisdom/design Button: secondary, size S; ghost for icon-only */
+.wd-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:4px;box-sizing:border-box;height:28px;padding:0 8px;border:1px solid var(--wd-border-default);border-radius:8px;background-color:var(--wd-bg-surface);font:400 14px/20px 'Inter Variable',Inter,system-ui,sans-serif;color:var(--wd-fg-primary);white-space:nowrap;cursor:pointer}
+.wd-btn:hover:not(:disabled){background-image:linear-gradient(var(--wd-bg-hover),var(--wd-bg-hover))}
+.wd-btn:active:not(:disabled){background-color:var(--wd-bg-pressed);background-image:none}
+.wd-btn:disabled{color:var(--wd-fg-tertiary);cursor:not-allowed}
+.wd-btn:focus-visible{outline:2px solid var(--wd-focus);outline-offset:3px}
+.wd-ghost{width:28px;padding:0;border-color:transparent;background-color:transparent}
+.wc-ghost:hover{background:#F2F4F9 !important}
+.wc-nav:hover{background:#EEF0F5}
+.wc-link:hover{background:#EDEBFE !important}
+.wc-src:hover{color:#544AEF !important}
+.wc-fol:hover{text-decoration-color:#544AEF !important}
+button:focus-visible,a:focus-visible{outline:2px solid #544AEF;outline-offset:2px}
+@media (max-width: 760px){.wc-side-extra{display:none !important}}
+.step{font-size:13px;color:#6B7699}
+.card{border:1px solid #E4E8F2;border-radius:8px;background:#FFFFFF}
+.card-h{padding:16px 14px 0}
+.card-t{margin:0;font-size:13px;font-weight:600;color:#0B1020}
+.card-s{margin-top:4px;font-size:12px;color:#6B7699}
+.plot{position:relative;padding:20px 14px 0}
+.ch{display:flex;font-size:11px;color:#6B7699;border-bottom:1px solid #D5DAE5;padding-bottom:4px}
+.row{display:flex;align-items:center;height:27.5px;border-bottom:1px dotted #D5DAE5;font-size:11.5px;color:#1E2746}
+.row:last-of-type{border-bottom:0}
+.row .lb{flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .tr{position:relative;flex:1;height:100%;display:flex;align-items:center}
+.row .tr::before{content:"";position:absolute;left:0;right:0;top:4px;bottom:4px;background:#F2F2F3}
+.row .b{position:relative;height:19px;background:#1B66C4;transform-origin:left center}
+.row .v{position:relative;margin-left:6px;font-size:11px;color:#6B7699;white-space:nowrap}
+.row:hover .b{background:#15529E}
+.ax{position:relative;height:30px;border-top:1px solid #8A94B0;font-size:11px;color:#6B7699}
+.ax span{position:absolute;top:10px;transform:translateX(-50%);white-space:nowrap}
+.ax i{position:absolute;top:0;width:1px;height:5px;background:#8A94B0}
+.tbl{width:100%;border-collapse:collapse;font-size:12px;margin-top:4px}
+.tbl th{text-align:left;font-weight:500;color:#6B7699;padding:6px 8px;border-bottom:1px solid #E4E8F2}
+.tbl td{padding:6px 8px;border-bottom:1px solid #F0F2F7;color:#1E2746;font-variant-numeric:tabular-nums}
+.tbl th:last-child,.tbl td:last-child{text-align:right}
+.card-f{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:16px;padding:8px 14px;border-top:1px solid #EEF0F5;font-size:12.5px;color:#4A5578}
+.chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 8px;border:0;border-radius:6px;background:#F2F4F7;color:#4A5578;font:inherit}
+.fr{display:flex;align-items:center;gap:14px}
+.ex{display:inline-flex;align-items:center;gap:6px;border:0;background:transparent;color:inherit;font:inherit;padding:4px;border-radius:6px}
+.tg{display:inline-flex;align-items:center;gap:8px;border:0;background:transparent;color:#1E2746;font:inherit;padding:4px;border-radius:6px;cursor:pointer}
+.tg .sw{width:26px;height:14px;border-radius:7px;background:#C9CFDC;position:relative;transition:background 120ms}
+.tg .sw::after{content:"";position:absolute;top:2px;left:2px;width:10px;height:10px;border-radius:50%;background:#FFFFFF;transition:left 120ms}
+.tg[aria-pressed="true"] .sw{background:#1B66C4}
+.tg[aria-pressed="true"] .sw::after{left:14px}
+.upd{text-align:right;font-size:11.5px;color:#6B7699;margin-top:8px}
+.tk{border:1px solid #E4E8F2;border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.tk h3{margin:0;font-size:13px;font-weight:600;color:#0B1020}
+.tk p{margin:0;font-size:13px;line-height:1.6;color:#1E2746;max-width:72ch}
+.src{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-size:12px;color:#4A5578;text-decoration:none}
+</style>
+</head>
+<body>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; font-family: Inter, 'Avenir Next LT Pro', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #1E2746; background: #FFFFFF">
+
+<nav aria-label="Workspace" style="flex: 1 1 240px; max-width: 100%; box-sizing: border-box; background: #F7F8FA; border-right: 1px solid #EEF0F5; padding: 16px 12px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 0 6px">
+<div style="display: flex; align-items: center; gap: 8px"><img src="wisdom-logo.png" alt="" style="width: 22px; height: 24px; object-fit: contain"><span style="font-size: 17px; font-weight: 600; color: #0B1020; letter-spacing: -0.01em">WisdomAI</span></div>
+<button type="button" class="wc-ghost" aria-label="Collapse sidebar" style="width: 28px; height: 28px; border: 0; border-radius: 6px; background: transparent; color: #4A5578; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 3v18"></path></svg></button>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px"><a href="#" class="wc-nav" style="display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; color: #1E2746; text-decoration: none; font-size: 13.5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg><span style="flex: 1">New chat</span><span style="font-size: 11px; color: #6B7699; background: #EEF0F5; border-radius: 4px; padding: 1px 5px">⌘ ⇧ O</span></a><a href="#" class="wc-nav" style="display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; color: #1E2746; text-decoration: none; font-size: 13.5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg><span style="flex: 1">Search</span><span style="font-size: 11px; color: #6B7699; background: #EEF0F5; border-radius: 4px; padding: 1px 5px">⌘ K</span></a><a href="#" class="wc-nav" style="display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; color: #1E2746; text-decoration: none; font-size: 13.5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"></path><circle cx="12" cy="12" r="3"></circle></svg><span style="flex: 1">Owls</span></a><a href="#" class="wc-nav" style="display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; color: #1E2746; text-decoration: none; font-size: 13.5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect></svg><span style="flex: 1">Apps</span></a><a href="#" class="wc-nav" style="display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; color: #1E2746; text-decoration: none; font-size: 13.5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 8V4H8"></path><rect x="4" y="8" width="16" height="12" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></svg><span style="flex: 1">Agents</span></a><a href="#" class="wc-nav" style="display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; color: #1E2746; text-decoration: none; font-size: 13.5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg><span style="flex: 1">Domains</span></a><a href="#" class="wc-nav" style="display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; color: #1E2746; text-decoration: none; font-size: 13.5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M8 3 4 7l4 4"></path><path d="M4 7h16"></path><path d="m16 21 4-4-4-4"></path><path d="M20 17H4"></path></svg><span style="flex: 1">Connections</span></a><a href="#" class="wc-nav" style="display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; color: #1E2746; text-decoration: none; font-size: 13.5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 6h.01"></path><path d="M3 12h.01"></path><path d="M3 18h.01"></path><path d="M8 6h13"></path><path d="M8 12h13"></path><path d="M8 18h13"></path></svg><span style="flex: 1">Chat Log</span></a><a href="#" class="wc-nav" style="display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; color: #1E2746; text-decoration: none; font-size: 13.5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="5" cy="12" r="1"></circle><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle></svg><span style="flex: 1">More</span></a></div>
+<div class="wc-side-extra" style="display: flex; flex-direction: column; gap: 2px">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 0 10px 6px; font-size: 12px; color: #6B7699"><span>Recent chats</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3z"></path></svg></div>
+<a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Product lines causing profit de…</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Descriptive business insights …</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Descriptive business insights i…</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Descriptive business insights i…</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Market focus and business insi…</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Key insights from the data</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Dataset exploration and custo…</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Clone of High cardinality scatt…</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Ceo dashboard and discount i…</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Data visualization and trend in…</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Domain info and GDP per capit…</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Scatter and bubble charts by c…</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Dataset exploration and separ…</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Request for five chart visualiza…</a><a href="#" class="wc-nav" style="display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: #4A5578; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; background: #E9EBF1; color: #0B1020">Billionaire dataset insights c…</a>
+</div>
+<div class="wc-side-extra" style="margin-top: auto; display: flex; flex-direction: column; gap: 4px; border-top: 1px solid #EEF0F5; padding-top: 12px">
+<a href="#" class="wc-nav" style="display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; font-size: 13px; color: #1E2746; text-decoration: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg>Notifications</a>
+<div style="display: flex; align-items: center; gap: 10px; padding: 7px 10px; font-size: 13px"><span style="width: 20px; height: 20px; border-radius: 5px; background: #E4E8F2; font-size: 11px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center">W</span>WisdomAI</div>
+<div style="display: flex; align-items: center; gap: 10px; padding: 7px 10px; font-size: 13px"><span style="width: 22px; height: 22px; border-radius: 50%; background: #C2E85C; color: #20235F; font-size: 10px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center">LS</span>Lisa Strausfeld</div>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+<header style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 24px; border-bottom: 1px solid #F2F4F9; flex-wrap: wrap">
+<button type="button" class="wc-ghost" style="display: inline-flex; align-items: center; gap: 6px; border: 0; background: transparent; font: 500 13.5px Inter, 'Avenir Next LT Pro', system-ui, sans-serif; color: #1E2746; padding: 4px 6px; border-radius: 6px">Billionaire dataset insights country and business category<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div style="display: flex; gap: 4px; color: #4A5578"><button type="button" class="wc-ghost" aria-label="About this chat" style="width: 32px; height: 32px; border: 0; border-radius: 8px; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button><button type="button" class="wc-ghost" aria-label="Share chat" style="width: 32px; height: 32px; border: 0; border-radius: 8px; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.59 13.51 6.83 3.98"></path><path d="m15.41 6.51-6.82 3.98"></path></svg></button></div>
+</header>
+
+<div style="width: 100%; max-width: 784px; margin: 0 auto; box-sizing: border-box; padding: 28px 24px 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; justify-content: flex-end"><div style="max-width: 80%; background: #F2F4F9; border-radius: 16px; padding: 10px 16px; font-size: 13.5px; line-height: 1.5; color: #0B1020">Which citizenship countries have the most billionaire entries and the most combined wealth in April 2024?</div></div>
+
+<div class="step">Queried and charted billionaire citizenship data</div>
+<div class="card-wrap" id="c-entries"></div>
+
+<div class="step">Charted billionaire wealth by citizenship</div>
+<div class="card-wrap" id="c-wealth"></div>
+
+<div class="step">Composed response</div>
+<section aria-labelledby="sum-h" style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<h2 id="sum-h" style="margin: 0; font-size: 15px; font-weight: 600; color: #0B1020">Citizenship-country rankings and wealth shares</h2>
+<div style="display: flex; gap: 2px; color: #4A5578"><button type="button" class="wc-ghost" aria-label="Open full screen" style="width: 30px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></button><button type="button" class="wc-ghost" aria-label="Save to dashboard" style="width: 30px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 3v18h18"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg></button><button type="button" class="wc-ghost" aria-label="Share" style="width: 30px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: inherit; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.59 13.51 6.83 3.98"></path><path d="m15.41 6.51-6.82 3.98"></path></svg></button></div>
+</div>
+<div style="font-size: 13px; color: #6B7699">Key takeaways</div>
+<article class="tk"><h3>United States leads both rankings</h3><p>The United States accounts for <strong>29.2%</strong> of entries and <strong>40.1%</strong> of combined billionaire wealth in April 2024.</p></article>
+<article class="tk"><h3>China and India hold the next spots</h3><p>China ranks second and India third on both entry count and combined wealth.</p></article>
+<article class="tk"><h3>France ranks higher on wealth than headcount</h3><p>France is <strong>11th</strong> with <strong>53</strong> entries, but <strong>4th</strong> in combined wealth at <strong>$673.5 billion</strong>, ahead of Germany’s <strong>$643.9 billion</strong>.</p>
+<a href="#" class="src wc-src"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg>April 2024 citizenship-country rankings and wealth shares</a></article>
+<article style="background: #F7F8FA; border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; margin-top: 4px">
+<h3 style="margin: 0; font-size: 12.5px; font-weight: 500; color: #4A5578">Method and scope</h3>
+<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #1E2746; max-width: 72ch">The charts each show the top 10 citizenship countries. Counts are listed entries, not deduplicated individuals; wealth is the sum of their reported net worth. Citizenship labels are retained as recorded, so China, Hong Kong, and Taiwan remain separate. These are citizenship-based rankings, not rankings by residence or wealth held within a country.</p>
+</article>
+</section>
+
+<div style="display: flex; align-items: center; gap: 2px; flex-wrap: wrap; color: #4A5578; font-size: 12.5px">
+<button type="button" class="wc-ghost" style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 8px; border: 0; border-radius: 8px; background: transparent; color: inherit; font: 500 12.5px Inter, 'Avenir Next LT Pro', system-ui, sans-serif"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>Explain</button>
+<button type="button" class="wc-ghost" aria-label="Good response" style="display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: 8px; background: transparent; color: #4A5578; cursor: pointer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M7 10v12"></path><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"></path></svg></button><button type="button" class="wc-ghost" aria-label="Bad response" style="display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: 8px; background: transparent; color: #4A5578; cursor: pointer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M17 14V2"></path><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"></path></svg></button><button type="button" class="wc-ghost" aria-label="Share" style="display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: 8px; background: transparent; color: #4A5578; cursor: pointer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.59 13.51 6.83 3.98"></path><path d="m15.41 6.51-6.82 3.98"></path></svg></button><button type="button" class="wc-ghost" aria-label="Copy link" style="display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: 8px; background: transparent; color: #4A5578; cursor: pointer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></button><button type="button" class="wc-ghost" aria-label="Save to dashboard" style="display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: 8px; background: transparent; color: #4A5578; cursor: pointer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 3v18h18"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg></button><button type="button" class="wc-ghost" aria-label="Delete" style="display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: 8px; background: transparent; color: #4A5578; cursor: pointer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path></svg></button>
+<span style="margin-left: 8px; color: #6B7699">57.9s</span>
+</div>
+</div>
+
+<div style="position: sticky; bottom: 0; z-index: 10; margin-top: 16px; background: linear-gradient(to bottom, rgba(255,255,255,0), #FFFFFF 28px); padding: 24px 24px 20px">
+<div style="width: 100%; max-width: 736px; margin: 0 auto; box-sizing: border-box; border: 1px solid #E4E8F2; border-radius: 16px; background: #FFFFFF; box-shadow: 0 2px 6px rgba(20,26,51,0.06), 0 1px 2px rgba(20,26,51,0.04); padding: 12px 14px; display: flex; flex-direction: column; gap: 10px">
+<label for="ask" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Ask a follow-up</label>
+<input id="ask" type="text" placeholder="Which business categories account for the most billionaire wealth in April 2024?" style="border: 0; outline: none; font: 400 13.5px Inter, 'Avenir Next LT Pro', system-ui, sans-serif; color: #0B1020; padding: 4px 2px; background: transparent; min-width: 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+<div style="display: flex; align-items: center; gap: 8px"><button type="button" class="wc-ghost" aria-label="Attach" style="width: 30px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: #4A5578; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button><button type="button" class="wc-ghost" style="display: inline-flex; align-items: center; gap: 6px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: #1E2746; font: 500 12.5px Inter, 'Avenir Next LT Pro', system-ui, sans-serif; padding: 0 8px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14a9 3 0 0 0 18 0V5"></path><path d="M3 12a9 3 0 0 0 18 0"></path></svg>all_billionaires_1997_2024.csv<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></button></div>
+<div style="display: flex; align-items: center; gap: 6px"><button type="button" class="wc-ghost" style="display: inline-flex; align-items: center; gap: 4px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: #1E2746; font: 500 12.5px Inter, 'Avenir Next LT Pro', system-ui, sans-serif; padding: 0 8px">Thinking<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></button><button type="button" class="wc-ghost" aria-label="Dictate" style="width: 30px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: #4A5578; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><path d="M12 19v3"></path></svg></button><button type="button" aria-label="Send" style="width: 32px; height: 32px; border: 0; border-radius: 10px; background: #F2F4F9; color: #6B7699; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></button></div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<script>
+(function () {
+  var I = {
+    filter: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3z"></path></svg>',
+    down: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>',
+    info: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>',
+    more: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"></circle><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle></svg>'
+  };
+  var C = [
+    { id: 'c-entries', title: 'Billionaire Entries by Citizenship', sub: 'Top 10 countries · April 2024 snapshot',
+      col: 'Billionaire entries', lw: 89, max: 1000, ticks: [0, 250, 500, 750, 1000],
+      tick: function (v) { return v.toLocaleString('en-US'); }, fmt: function (v) { return String(v); },
+      rows: [['United States', 813], ['China', 406], ['India', 200], ['Germany', 132], ['Russia', 120], ['Italy', 73], ['Brazil', 69], ['Hong Kong', 67], ['Canada', 67], ['United Kingdom', 55]] },
+    { id: 'c-wealth', title: 'Billionaire Wealth by Citizenship', sub: 'Top 10 countries by combined net worth · April 2024 · US$ billions',
+      col: 'Combined Net Worth (US$B)', lw: 77, max: 8000, ticks: [0, 2000, 4000, 6000, 8000],
+      tick: function (v) { return '$' + v.toLocaleString('en-US') + 'B'; },
+      fmt: function (v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + 'B'; },
+      rows: [['United States', 5700.8], ['China', 1335.6], ['India', 953.7], ['France', 673.5], ['Germany', 643.9], ['Russia', 536.5], ['Hong Kong', 329.7], ['Canada', 314.7], ['Italy', 301.7], ['Brazil', 230.9]] }
+  ];
+  function chart(c) {
+    var h = '<div class="ch"><span style="width:' + c.lw + 'px;flex:none">Country</span><span>' + c.col + '</span></div>';
+    c.rows.forEach(function (r, i) {
+      h += '<div class="row" title="' + r[0] + ': ' + c.fmt(r[1]) + '"><span class="lb" style="width:' + c.lw + 'px">' + r[0] +
+        '</span><span class="tr"><span class="b wc-bar" style="width:' + (r[1] / c.max * 100) + '%;animation-delay:' + (i * 30) + 'ms"></span><span class="v">' + c.fmt(r[1]) + '</span></span></div>';
+    });
+    h += '<div style="display:flex"><span style="width:' + c.lw + 'px;flex:none"></span><div class="ax" style="flex:1">';
+    c.ticks.forEach(function (t) {
+      var p = t / c.max * 100;
+      h += '<i style="left:calc(' + p + '% - ' + (p === 100 ? 1 : 0) + 'px)"></i><span style="left:' + p + '%' + (p === 100 ? ';transform:translateX(-100%)' : '') + '">' + c.tick(t) + '</span>';
+    });
+    return h + '</div></div>';
+  }
+  function table(c) {
+    var h = '<table class="tbl"><thead><tr><th scope="col">Country</th><th scope="col">' + c.col + '</th></tr></thead><tbody>';
+    c.rows.forEach(function (r) { h += '<tr><td>' + r[0] + '</td><td>' + c.fmt(r[1]) + '</td></tr>'; });
+    return h + '</tbody></table>';
+  }
+  C.forEach(function (c) {
+    var el = document.getElementById(c.id);
+    el.innerHTML = '<div class="card"><div class="card-h"><h3 class="card-t">' + c.title + '</h3><div class="card-s">' + c.sub + '</div></div>' +
+      '<div class="plot">' + chart(c) + '</div>' +
+      '<div class="card-f"><button type="button" class="chip wc-ghost" aria-label="2 filters">' + I.filter + '2' + I.down + '</button>' +
+      '<div class="fr"><button type="button" class="ex wc-ghost">Explain this ' + I.info + '</button>' +
+      '<button type="button" class="tg" aria-pressed="false"><span class="sw" aria-hidden="true"></span>Show data</button>' +
+      '<button type="button" class="ex wc-ghost" aria-label="More options">' + I.more + '</button></div></div></div>' +
+      '<div class="upd">Updated at Dec 1, 6:48 PM</div>';
+    var tg = el.querySelector('.tg'), plot = el.querySelector('.plot');
+    tg.addEventListener('click', function () {
+      var on = tg.getAttribute('aria-pressed') !== 'true';
+      tg.setAttribute('aria-pressed', String(on));
+      plot.innerHTML = on ? table(c) : chart(c);
+    });
+  });
+})();
+</script>
+</body>
+</html>
