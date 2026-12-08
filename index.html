@@ -28,6 +28,7 @@
   .bar strong { font-weight: 600; }
   .bar a { color: var(--accent); text-decoration: none; font-weight: 500; white-space: nowrap; }
   .bar a:hover { text-decoration: underline; }
+  .bar .links { display: flex; gap: 16px; }
   iframe { flex: 1; width: 100%; border: 0; }
   a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   @media (max-width: 800px) {
@@ -44,13 +45,13 @@
     <p>“Which citizenship countries have the most billionaire entries and the most combined wealth in April 2024?” Both pages are live HTML: hover the charts.</p>
     <h2>Contents</h2>
     <ol>
-      <li><a class="item" href="#1-original" data-src="original.html"><span class="n">1</span><span class="t">Original Wisdom chat response</span><span class="d">Two Wisdom charts, then the key takeaways</span></a></li>
-      <li><a class="item" href="#2-redesign" data-src="redesign.html"><span class="n">2</span><span class="t">Proposed redesign: findings with multi bar charts</span><span class="d">Each finding with its own entries-and-wealth chart; only the country it names is in color</span></a></li>
+      <li><a class="item" href="#1-original" data-src="original.html?v=2" data-wisdom="https://canary.gowisdom.ai/chat/dacc97f8-d126-4c9b-8fb5-36a0cb90f527/31#DF_eba0e928_2cbb_4d2a_973a_423655b02069"><span class="n">1</span><span class="t">Original Wisdom chat response</span><span class="d">Two Wisdom charts, then the key takeaways</span></a></li>
+      <li><a class="item" href="#2-redesign" data-src="redesign.html?v=2"><span class="n">2</span><span class="t">Proposed redesign: findings with multi bar charts</span><span class="d">Each finding with its own entries-and-wealth chart; only the country it names is in color</span></a></li>
     </ol>
   </nav>
   <main>
-    <div class="bar"><strong id="cur">Original Wisdom chat response</strong><a id="open" href="original.html" target="_blank" rel="noopener">Open full page ↗</a></div>
-    <iframe id="view" src="original.html" title="Selected screen"></iframe>
+    <div class="bar"><strong id="cur">Original Wisdom chat response</strong><span class="links"><a id="wisdom" href="https://canary.gowisdom.ai/chat/dacc97f8-d126-4c9b-8fb5-36a0cb90f527/31#DF_eba0e928_2cbb_4d2a_973a_423655b02069" target="_blank" rel="noopener">View original chat in Wisdom ↗</a><a id="open" href="original.html?v=2" target="_blank" rel="noopener">Open full page ↗</a></span></div>
+    <iframe id="view" src="original.html?v=2" title="Selected screen"></iframe>
   </main>
 </div>
 <script>
@@ -63,6 +64,8 @@
     var view = document.getElementById('view');
     if (view.getAttribute('src') !== src) view.setAttribute('src', src);
     document.getElementById('open').href = src;
+    var w = document.getElementById('wisdom');
+    if (a.dataset.wisdom) { w.href = a.dataset.wisdom; w.hidden = false; } else { w.hidden = true; }
     document.getElementById('cur').textContent = a.querySelector('.t').textContent;
   }
   window.addEventListener('hashchange', function () { show(location.hash); });
