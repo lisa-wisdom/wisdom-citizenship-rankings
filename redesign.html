@@ -56,9 +56,14 @@ button:focus-visible,a:focus-visible{outline:2px solid #544AEF;outline-offset:2p
 .mb-r .v{position:absolute;top:0;line-height:20px;font-size:12px;color:#262626;white-space:nowrap;font-variant-numeric:tabular-nums}
 .mb-r.f .v{font-weight:600}
 .ed-plot.hov .mb-r:not(.on){opacity:.4}
-.tip{position:absolute;z-index:5;pointer-events:none;background:#0B1020;color:#FFFFFF;font-size:12px;line-height:1.5;padding:7px 10px;border-radius:6px;white-space:nowrap;box-shadow:0 4px 12px rgba(11,16,32,.18)}
-.tip b{font-weight:600}
-.tip i{display:inline-block;width:8px;height:8px;margin-right:6px;font-style:normal}
+/* Tooltip (Wisdom chart library, light): white, hairline outline, soft shadow, 9px corners */
+.tip{position:absolute;z-index:5;pointer-events:none;box-sizing:border-box;min-width:212px;background:#FFFFFF;color:#1E2746;border:1px solid rgba(30,39,70,0.14);border-radius:9px;box-shadow:0 8px 20px rgba(20,26,51,0.16);padding:11px 13px 10px;font-size:12.5px;line-height:15px;white-space:nowrap}
+.tip .tt{font-weight:600;margin-bottom:8px}
+.tip .tl{display:flex;align-items:center;gap:6px;margin-top:4px}
+.tip .tl i{flex:none;width:8px;height:8px;border-radius:2px}
+.tip .tl span{flex:1;color:#6B7387}
+.tip .tl b{font-weight:600;color:#1E2746;margin-left:16px}
+.tip hr{border:0;border-top:1px solid rgba(30,39,70,0.12);margin:8px 0 4px}
 @media (max-width: 520px){.mb-h,.mb-r{grid-template-columns:92px 1fr 1fr;column-gap:14px}}
 .srcs{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px}
 .src{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#4A5578;text-decoration:none}
@@ -186,9 +191,11 @@ button:focus-visible,a:focus-visible{outline:2px solid #544AEF;outline-offset:2p
     var d = D[+row.dataset.j], plot = row.closest('.ed-plot');
     plot.classList.add('hov'); row.classList.add('on');
     tip = document.createElement('div'); tip.className = 'tip';
-    tip.innerHTML = '<b>' + d[0] + '</b>' + P.map(function (p) {
-      return '<br><i style="background:' + p.color + '"></i>' + (p.idx === 1 ? 'Entries: ' : 'Net worth: ') + p.fmt(d[p.idx]) +
-        ' · rank ' + d[p.rk] + ' · ' + (d[p.idx] / p.total * 100).toFixed(1) + '%';
+    var nm = function (p) { return p.idx === 1 ? 'Entries' : 'Net worth'; };
+    tip.innerHTML = '<div class="tt">' + d[0] + '</div>' + P.map(function (p) {
+      return '<div class="tl"><i style="background:' + p.color + '"></i><span>' + nm(p) + ' · rank ' + d[p.rk] + '</span><b>' + p.fmt(d[p.idx]) + '</b></div>';
+    }).join('') + '<hr>' + P.map(function (p) {
+      return '<div class="tl"><span>Share of ' + (p.idx === 1 ? 'entries' : 'wealth') + '</span><b>' + (d[p.idx] / p.total * 100).toFixed(1) + '%</b></div>';
     }).join('');
     plot.appendChild(tip);
     var x = Math.max(0, Math.min(plot.clientWidth - tip.offsetWidth, 128));
